@@ -1,10 +1,10 @@
-# Bloques de la hoja "Data campañas fármacos 2026" — corte 2026-12-07.
+# Bloques de la hoja "Data campañas fármacos 2026" — corte 2026-12-10.
 # Alcance, frecuencia y CPM de campaña = columnas "Reach Nuevo", "Frec Nuevo" y "CPM Nuevo" de cada hoja.
 # Global por día: fecha alcance impresiones interacciones costo clics
 # Creativos por día: fecha|anuncio plataforma alcance impresiones interacciones;...
 MARCAS = {
  'Listerine': dict(
-  campana='FARMACO_LISTERINE_RCH_MANT_NOV_2026', alcance=380700, frecuencia=2.15, cpm=0.15,
+  campana='FARMACO_LISTERINE_RCH_MANT_NOV_2026', alcance=420013, frecuencia=2.31, cpm=0.15,
   diario="""2026-11-17 29259 30474 20 4.01 29
 2026-11-18 38941 40484 18 6.58 31
 2026-11-19 35418 37109 19 6.23 34
@@ -23,10 +23,16 @@ MARCAS = {
 2026-12-03 54160 54963 26 6.65 37
 2026-12-04 52881 53996 33 6.93 57
 2026-12-05 51302 54459 22 7.46 60
-2026-12-06 55789 56927 29 7.81 41
-2026-12-07 5399 5651 0 0.8 3""",
-  cre="""2026-12-07|PPL_MANT_V1 facebook 86 120 0;PPL_MANT_V1 instagram 3 4 0;PPL_MANT_V1 whatsapp 23 31 0;PPL_MANT_V2 facebook 4682 4899 0;PPL_MANT_V2 instagram 277 281 0;PPL_MANT_V2 threads 5 5 0;PPL_MANT_V2 whatsapp 306 311 0
-2026-12-06|PPL_MANT_V1 facebook 69 69 0;PPL_MANT_V1 instagram 1 1 0;PPL_MANT_V2 facebook 50450 51887 26;PPL_MANT_V2 instagram 4057 4057 3;PPL_MANT_V2 threads 3 3 0;PPL_MANT_V2 whatsapp 910 910 0
+2026-12-06 55880 57106 29 7.83 42
+2026-12-07 52053 52092 21 7.03 40
+2026-12-08 52254 52254 25 7.2 44
+2026-12-09 49415 51676 20 7.47 35
+2026-12-10 3061 3303 1 0.47 2""",
+  cre="""2026-12-10|PPL_MANT_V1 facebook 6 6 0;PPL_MANT_V2 facebook 2625 2903 1;PPL_MANT_V2 instagram 326 347 0;PPL_MANT_V2 threads 2 2 0;PPL_MANT_V2 whatsapp 43 45 0
+2026-12-09|PPL_MANT_V1 facebook 441 448 0;PPL_MANT_V1 instagram 86 86 0;PPL_MANT_V1 whatsapp 19 19 0;PPL_MANT_V2 facebook 41669 43541 20;PPL_MANT_V2 instagram 6555 6679 0;PPL_MANT_V2 threads 7 7 0;PPL_MANT_V2 whatsapp 869 896 0
+2026-12-08|PPL_MANT_V1 facebook 14 14 0;PPL_MANT_V1 whatsapp 2 2 0;PPL_MANT_V2 facebook 45950 46844 24;PPL_MANT_V2 instagram 4862 4862 1;PPL_MANT_V2 threads 6 6 0;PPL_MANT_V2 whatsapp 523 526 0
+2026-12-07|PPL_MANT_V1 facebook 983 983 0;PPL_MANT_V1 instagram 110 113 0;PPL_MANT_V1 threads 1 1 0;PPL_MANT_V1 whatsapp 138 138 0;PPL_MANT_V2 facebook 45501 45501 20;PPL_MANT_V2 instagram 4129 4347 1;PPL_MANT_V2 threads 6 6 0;PPL_MANT_V2 whatsapp 989 1003 0
+2026-12-06|PPL_MANT_V1 facebook 70 70 0;PPL_MANT_V1 instagram 1 1 0;PPL_MANT_V2 facebook 50573 52065 26;PPL_MANT_V2 instagram 4057 4057 3;PPL_MANT_V2 threads 3 3 0;PPL_MANT_V2 whatsapp 910 910 0
 2026-12-05|PPL_MANT_V1 facebook 2574 2599 1;PPL_MANT_V1 instagram 295 299 1;PPL_MANT_V1 whatsapp 88 88 0;PPL_MANT_V2 facebook 44299 46807 19;PPL_MANT_V2 instagram 3794 3794 1;PPL_MANT_V2 threads 7 7 0;PPL_MANT_V2 whatsapp 852 865 0
 2026-12-04|PPL_MANT_V1 facebook 156 158 1;PPL_MANT_V1 instagram 11 12 0;PPL_MANT_V1 whatsapp 6 6 0;PPL_MANT_V2 facebook 47489 48589 31;PPL_MANT_V2 instagram 4373 4443 1;PPL_MANT_V2 threads 1 1 0;PPL_MANT_V2 whatsapp 773 787 0
 2026-12-03|PPL_MANT_V1 facebook 1682 1735 0;PPL_MANT_V1 instagram 198 198 2;PPL_MANT_V1 whatsapp 9 9 0;PPL_MANT_V2 facebook 47642 48193 24;PPL_MANT_V2 instagram 3935 3989 0;PPL_MANT_V2 threads 6 6 0;PPL_MANT_V2 whatsapp 833 833 0
@@ -45,11 +51,11 @@ MARCAS = {
 2026-11-19|PPL_MANT_V1 facebook 996 1024 1;PPL_MANT_V1 instagram 42 42 0;PPL_MANT_V1 whatsapp 9 9 0;PPL_MANT_V2 facebook 30097 30939 16;PPL_MANT_V2 instagram 4468 4541 2;PPL_MANT_V2 whatsapp 531 554 0
 2026-11-18|PPL_MANT_V1 facebook 483 504 0;PPL_MANT_V1 instagram 35 35 0;PPL_MANT_V1 whatsapp 23 23 0;PPL_MANT_V2 facebook 33187 34327 17;PPL_MANT_V2 instagram 4970 5071 1;PPL_MANT_V2 whatsapp 518 524 0
 2026-11-17|PPL_MANT_V1 facebook 3689 3896 1;PPL_MANT_V1 instagram 310 313 0;PPL_MANT_V1 threads 3 3 0;PPL_MANT_V1 whatsapp 4294 4294 0;PPL_MANT_V2 facebook 18367 19041 15;PPL_MANT_V2 instagram 2638 2758 4;PPL_MANT_V2 threads 5 5 0;PPL_MANT_V2 whatsapp 158 164 0""",
-  gen=[('male', 192413), ('female', 181643), ('unknown', 1539)],
-  edad=[('18-24', 118936), ('25-34', 109990), ('35-44', 67776), ('45-54', 40620), ('55-64', 24242), ('65+', 14551)],
-  reg=[('Managua Department', 128052), ('León Department', 27843), ('Matagalpa Department', 27381), ('Masaya Department', 26823), ('Chinandega Department', 26421), ('Estelí Department', 18259), ('Región Autónoma del Atlántico Norte', 16774), ('Región Autónoma del Atlántico Sur', 16371), ('Nueva Segovia Department', 15938), ('Rivas Department', 15089), ('Jinotega Department', 13572), ('Chontales Department', 13268), ('Granada Department', 13202), ('Carazo Department', 11474), ('Boaco Department', 8779), ('Madriz Department', 6840), ('Río San Juan Department', 6183), ('Unknown', 94)]),
+  gen=[('male', 213055), ('female', 201931), ('unknown', 1714)],
+  edad=[('18-24', 131041), ('25-34', 123382), ('35-44', 75752), ('45-54', 44781), ('55-64', 27287), ('65+', 16393)],
+  reg=[('Managua Department', 141900), ('Matagalpa Department', 31058), ('León Department', 30632), ('Masaya Department', 29508), ('Chinandega Department', 29087), ('Estelí Department', 19905), ('Región Autónoma del Atlántico Norte', 18707), ('Región Autónoma del Atlántico Sur', 18168), ('Nueva Segovia Department', 17463), ('Rivas Department', 16863), ('Jinotega Department', 15120), ('Granada Department', 14734), ('Chontales Department', 14732), ('Carazo Department', 13096), ('Boaco Department', 9531), ('Madriz Department', 7683), ('Río San Juan Department', 6799), ('Unknown', 111)]),
  'Lubriderm': dict(
-  campana='FARMACO_LUBRIDERM_RCH_MANT_NOV_2026', alcance=403159, frecuencia=2.07, cpm=0.15,
+  campana='FARMACO_LUBRIDERM_RCH_MANT_NOV_2026', alcance=450714, frecuencia=2.19, cpm=0.14,
   diario="""2026-11-17 27481 28441 23 3.77 52
 2026-11-18 37952 40613 32 6.52 61
 2026-11-19 35274 37871 29 6.25 58
@@ -68,10 +74,16 @@ MARCAS = {
 2026-12-03 56257 56257 46 6.55 106
 2026-12-04 51883 54646 71 6.85 132
 2026-12-05 54578 56332 54 7.47 124
-2026-12-06 55034 56510 30 7.62 66
-2026-12-07 5187 5537 3 0.68 8""",
-  cre="""2026-12-07|PPL_MANT_V1 facebook 69 157 0;PPL_MANT_V1 instagram 3 5 0;PPL_MANT_V1 whatsapp 0 1 0;PPL_MANT_V2 facebook 4747 5042 3;PPL_MANT_V2 instagram 267 275 0;PPL_MANT_V2 whatsapp 55 57 0
-2026-12-06|PPL_MANT_V1 facebook 75 76 0;PPL_MANT_V1 instagram 1 1 0;PPL_MANT_V1 whatsapp 1 1 0;PPL_MANT_V2 facebook 50740 52586 28;PPL_MANT_V2 instagram 2557 2557 2;PPL_MANT_V2 threads 6 6 0;PPL_MANT_V2 whatsapp 1283 1283 0
+2026-12-06 55156 56705 32 7.63 68
+2026-12-07 51806 52075 37 7.04 94
+2026-12-08 53579 53846 54 7.08 114
+2026-12-09 46603 49068 45 6.85 95
+2026-12-10 3682 3862 0 0.57 1""",
+  cre="""2026-12-10|PPL_MANT_V1 facebook 15 15 0;PPL_MANT_V1 whatsapp 1 1 0;PPL_MANT_V2 facebook 3211 3361 0;PPL_MANT_V2 instagram 237 248 0;PPL_MANT_V2 whatsapp 228 237 0
+2026-12-09|PPL_MANT_V1 facebook 1436 1477 1;PPL_MANT_V1 instagram 15 15 0;PPL_MANT_V1 whatsapp 74 74 0;PPL_MANT_V2 facebook 41736 43365 43;PPL_MANT_V2 instagram 3120 3156 1;PPL_MANT_V2 threads 9 9 0;PPL_MANT_V2 whatsapp 959 972 0
+2026-12-08|PPL_MANT_V1 facebook 23 24 1;PPL_MANT_V2 facebook 48459 48909 53;PPL_MANT_V2 instagram 2875 2875 0;PPL_MANT_V2 threads 14 14 0;PPL_MANT_V2 whatsapp 2024 2024 0
+2026-12-07|PPL_MANT_V1 facebook 1388 1400 2;PPL_MANT_V1 instagram 38 38 0;PPL_MANT_V1 whatsapp 22 22 0;PPL_MANT_V2 facebook 45545 46640 34;PPL_MANT_V2 instagram 3197 3197 1;PPL_MANT_V2 threads 1 1 0;PPL_MANT_V2 whatsapp 777 777 0
+2026-12-06|PPL_MANT_V1 facebook 75 76 0;PPL_MANT_V1 instagram 1 1 0;PPL_MANT_V1 whatsapp 1 1 0;PPL_MANT_V2 facebook 50843 52779 30;PPL_MANT_V2 instagram 2557 2557 2;PPL_MANT_V2 threads 6 6 0;PPL_MANT_V2 whatsapp 1285 1285 0
 2026-12-05|PPL_MANT_V1 facebook 2829 2829 1;PPL_MANT_V1 instagram 95 95 0;PPL_MANT_V1 whatsapp 33 33 0;PPL_MANT_V2 facebook 47738 48515 53;PPL_MANT_V2 instagram 2485 2485 0;PPL_MANT_V2 threads 6 6 0;PPL_MANT_V2 whatsapp 2369 2369 0
 2026-12-04|PPL_MANT_V1 facebook 419 419 1;PPL_MANT_V1 instagram 2 2 0;PPL_MANT_V1 whatsapp 6 6 0;PPL_MANT_V2 facebook 48183 49855 69;PPL_MANT_V2 instagram 2852 2852 1;PPL_MANT_V2 threads 5 5 0;PPL_MANT_V2 whatsapp 1446 1507 0
 2026-12-03|PPL_MANT_V1 facebook 1742 1780 1;PPL_MANT_V1 instagram 26 26 0;PPL_MANT_V1 whatsapp 18 18 0;PPL_MANT_V2 facebook 49853 49853 43;PPL_MANT_V2 instagram 3072 3072 2;PPL_MANT_V2 threads 7 7 0;PPL_MANT_V2 whatsapp 1491 1501 0
@@ -90,11 +102,11 @@ MARCAS = {
 2026-11-19|PPL_MANT_V1 facebook 27347 29464 25;PPL_MANT_V1 instagram 4190 4190 0;PPL_MANT_V1 threads 9 9 0;PPL_MANT_V1 whatsapp 2040 2040 0;PPL_MANT_V2 facebook 2013 2051 4;PPL_MANT_V2 instagram 70 70 0;PPL_MANT_V2 whatsapp 47 47 0
 2026-11-18|PPL_MANT_V1 facebook 31938 33994 31;PPL_MANT_V1 instagram 4549 4689 1;PPL_MANT_V1 threads 5 5 0;PPL_MANT_V1 whatsapp 1205 1224 0;PPL_MANT_V2 facebook 645 645 0;PPL_MANT_V2 instagram 21 21 0;PPL_MANT_V2 whatsapp 35 35 0
 2026-11-17|PPL_MANT_V1 facebook 19731 20661 19;PPL_MANT_V1 instagram 1896 1896 1;PPL_MANT_V1 threads 10 10 0;PPL_MANT_V1 whatsapp 101 104 0;PPL_MANT_V2 facebook 2304 2364 3;PPL_MANT_V2 instagram 223 224 0;PPL_MANT_V2 whatsapp 3174 3182 0""",
-  gen=[('female', 204003), ('male', 189369), ('unknown', 1709)],
-  edad=[('25-34', 115638), ('18-24', 111709), ('35-44', 78546), ('45-54', 47980), ('55-64', 30251), ('65+', 18008)],
-  reg=[('Managua Department', 138103), ('Masaya Department', 31479), ('León Department', 29875), ('Matagalpa Department', 28475), ('Chinandega Department', 27757), ('Estelí Department', 18367), ('Región Autónoma del Atlántico Sur', 17522), ('Rivas Department', 17048), ('Región Autónoma del Atlántico Norte', 16511), ('Nueva Segovia Department', 16412), ('Jinotega Department', 14278), ('Granada Department', 14220), ('Chontales Department', 14033), ('Carazo Department', 13378), ('Boaco Department', 9527), ('Madriz Department', 7065), ('Río San Juan Department', 5969), ('Unknown', 81)]),
+  gen=[('female', 230587), ('male', 207598), ('unknown', 1870)],
+  edad=[('25-34', 128444), ('18-24', 126710), ('35-44', 87271), ('45-54', 52849), ('55-64', 33269), ('65+', 19722)],
+  reg=[('Managua Department', 152859), ('Masaya Department', 34818), ('León Department', 33447), ('Matagalpa Department', 31335), ('Chinandega Department', 30918), ('Estelí Department', 20015), ('Región Autónoma del Atlántico Sur', 19460), ('Rivas Department', 18528), ('Región Autónoma del Atlántico Norte', 18320), ('Nueva Segovia Department', 18265), ('Jinotega Department', 16033), ('Granada Department', 15691), ('Chontales Department', 15687), ('Carazo Department', 14996), ('Boaco Department', 10456), ('Madriz Department', 7842), ('Río San Juan Department', 6584), ('Unknown', 108)]),
  'Hipoglós Sport': dict(
-  campana='FARMACO_HIPOGLOS_SPORT_RCH_MANT_NOV_2026', alcance=331749, frecuencia=2.04, cpm=0.15,
+  campana='FARMACO_HIPOGLOS_SPORT_RCH_MANT_NOV_2026', alcance=367096, frecuencia=2.25, cpm=0.15,
   diario="""2026-11-20 5277 5432 0 0.24 0
 2026-11-21 33084 35736 32 6.12 44
 2026-11-22 42181 44651 14 7.42 35
@@ -110,10 +122,16 @@ MARCAS = {
 2026-12-03 54064 55177 20 6.66 41
 2026-12-04 48397 51919 24 6.81 43
 2026-12-05 50506 53188 15 7.44 30
-2026-12-06 55677 57870 22 7.94 42
-2026-12-07 4412 4614 1 0.63 2""",
-  cre="""2026-12-07|PPL_MANT_V2 facebook 85 140 0;PPL_MANT_V2 instagram 5 8 0;PPL_MANT_V1 facebook 3847 3998 1;PPL_MANT_V1 instagram 401 402 0;PPL_MANT_V1 whatsapp 63 66 0
-2026-12-06|PPL_MANT_V2 facebook 54 57 0;PPL_MANT_V2 instagram 2 2 0;PPL_MANT_V1 facebook 47304 49258 20;PPL_MANT_V1 instagram 7230 7418 2;PPL_MANT_V1 threads 6 6 0;PPL_MANT_V1 whatsapp 1129 1129 0
+2026-12-06 55733 57989 22 7.95 42
+2026-12-07 49000 52264 23 7.01 44
+2026-12-08 50007 51620 20 7.11 38
+2026-12-09 46584 47746 18 6.98 28
+2026-12-10 3943 4185 0 0.6 2""",
+  cre="""2026-12-10|PPL_MANT_V2 facebook 13 13 0;PPL_MANT_V2 whatsapp 4 4 0;PPL_MANT_V1 facebook 3049 3183 0;PPL_MANT_V1 instagram 595 650 0;PPL_MANT_V1 threads 7 7 0;PPL_MANT_V1 whatsapp 312 328 0
+2026-12-09|PPL_MANT_V2 facebook 536 536 0;PPL_MANT_V2 instagram 63 63 0;PPL_MANT_V1 facebook 35037 36364 15;PPL_MANT_V1 instagram 10249 10249 3;PPL_MANT_V1 threads 3 3 0;PPL_MANT_V1 whatsapp 524 531 0
+2026-12-08|PPL_MANT_V2 facebook 8 9 0;PPL_MANT_V2 whatsapp 3 3 0;PPL_MANT_V1 facebook 41478 43218 18;PPL_MANT_V1 instagram 7568 7649 2;PPL_MANT_V1 threads 4 4 0;PPL_MANT_V1 whatsapp 737 737 0
+2026-12-07|PPL_MANT_V2 facebook 1023 1040 0;PPL_MANT_V2 instagram 80 80 0;PPL_MANT_V2 threads 1 1 0;PPL_MANT_V2 whatsapp 229 229 0;PPL_MANT_V1 facebook 39839 41912 22;PPL_MANT_V1 instagram 6806 6843 1;PPL_MANT_V1 threads 15 16 0;PPL_MANT_V1 whatsapp 2143 2143 0
+2026-12-06|PPL_MANT_V2 facebook 54 57 0;PPL_MANT_V2 instagram 2 2 0;PPL_MANT_V1 facebook 47437 49377 20;PPL_MANT_V1 instagram 7230 7418 2;PPL_MANT_V1 threads 6 6 0;PPL_MANT_V1 whatsapp 1129 1129 0
 2026-12-05|PPL_MANT_V2 facebook 1770 1826 0;PPL_MANT_V2 instagram 245 245 0;PPL_MANT_V2 whatsapp 95 95 0;PPL_MANT_V1 facebook 40885 43951 14;PPL_MANT_V1 instagram 6309 6513 1;PPL_MANT_V1 threads 2 2 0;PPL_MANT_V1 whatsapp 556 556 0
 2026-12-04|PPL_MANT_V2 facebook 108 111 0;PPL_MANT_V2 instagram 13 13 0;PPL_MANT_V2 whatsapp 5 5 0;PPL_MANT_V1 facebook 41328 44323 20;PPL_MANT_V1 instagram 6735 6735 4;PPL_MANT_V1 threads 3 3 0;PPL_MANT_V1 whatsapp 729 729 0
 2026-12-03|PPL_MANT_V2 facebook 1758 1771 1;PPL_MANT_V2 instagram 191 191 0;PPL_MANT_V2 whatsapp 83 84 0;PPL_MANT_V1 facebook 44525 45865 16;PPL_MANT_V1 instagram 6507 6561 3;PPL_MANT_V1 threads 4 4 0;PPL_MANT_V1 whatsapp 701 701 0
@@ -129,7 +147,7 @@ MARCAS = {
 2026-11-22|PPL_MANT_V2 facebook 35528 37631 10;PPL_MANT_V2 instagram 5879 5879 4;PPL_MANT_V2 whatsapp 843 858 0;PPL_MANT_V1 facebook 246 248 0;PPL_MANT_V1 instagram 9 9 0;PPL_MANT_V1 whatsapp 26 26 0
 2026-11-21|PPL_MANT_V2 facebook 25506 27278 27;PPL_MANT_V2 instagram 4466 4635 2;PPL_MANT_V2 whatsapp 1203 1203 0;PPL_MANT_V1 facebook 2258 2296 3;PPL_MANT_V1 instagram 177 178 0;PPL_MANT_V1 whatsapp 146 146 0
 2026-11-20|PPL_MANT_V2 facebook 2822 2909 0;PPL_MANT_V2 instagram 22 22 0;PPL_MANT_V2 threads 7 7 0;PPL_MANT_V2 whatsapp 2263 2263 0;PPL_MANT_V1 facebook 91 93 0;PPL_MANT_V1 instagram 9 9 0;PPL_MANT_V1 whatsapp 129 129 0""",
-  gen=[('male', 161725), ('female', 156823), ('unknown', 1370)],
-  edad=[('18-24', 101324), ('25-34', 88900), ('35-44', 59569), ('45-54', 36608), ('55-64', 20579), ('65+', 11816)],
-  reg=[('Managua Department', 109890), ('León Department', 24222), ('Matagalpa Department', 23702), ('Chinandega Department', 22986), ('Masaya Department', 22547), ('Estelí Department', 16182), ('Región Autónoma del Atlántico Norte', 13984), ('Nueva Segovia Department', 13503), ('Región Autónoma del Atlántico Sur', 13495), ('Rivas Department', 13102), ('Jinotega Department', 11630), ('Chontales Department', 11395), ('Granada Department', 11074), ('Carazo Department', 9943), ('Boaco Department', 7578), ('Madriz Department', 5790), ('Río San Juan Department', 5002), ('Unknown', 95)]),
+  gen=[('male', 186852), ('female', 178071), ('unknown', 1558)],
+  edad=[('18-24', 115108), ('25-34', 100409), ('35-44', 67001), ('45-54', 41259), ('55-64', 23511), ('65+', 13214)],
+  reg=[('Managua Department', 125153), ('León Department', 27096), ('Matagalpa Department', 26468), ('Masaya Department', 25557), ('Chinandega Department', 25541), ('Estelí Department', 18161), ('Región Autónoma del Atlántico Norte', 15655), ('Región Autónoma del Atlántico Sur', 15059), ('Nueva Segovia Department', 15049), ('Rivas Department', 14677), ('Jinotega Department', 13256), ('Chontales Department', 12851), ('Granada Department', 12492), ('Carazo Department', 11401), ('Boaco Department', 8589), ('Madriz Department', 6583), ('Río San Juan Department', 5783), ('Unknown', 115)]),
 }
