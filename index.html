@@ -333,8 +333,8 @@ details.notes ul { line-height: 1.6; padding-left: 18px; }
   document.getElementById('lead').innerHTML = `Del ${F.fecha(desde)} al ${F.fecha(ult)}${enCurso ? ' (en curso)' : ''}, las tres campañas de mantenimiento suman <b>${F.int(imp)}</b> impresiones y <b>${F.int(inter)}</b> interacciones con una inversión de <b>${F.usd(inv)}</b>. Listerine tuvo un alcance de <b>${F.int(M[0].alcance)}</b>, Lubriderm de <b>${F.int(M[1].alcance)}</b> e Hipoglós Sport, que inició el ${F.fecha(M[2].T.desde)}, de <b>${F.int(M[2].alcance)}</b>.`;
   document.getElementById('hero-prods').innerHTML = M.map((m) => `<a class="hp" href="#m-${ID[m.marca]}" style="--c:${COL[m.marca]}"><div class="hp-logo"><img src="img/logos/${LOGO[m.marca]}.png" alt="${m.marca}"></div><div class="hp-img" style="background-image:url('img/${SLUG[m.marca]}_PPL_MANT_V1.jpg')" role="img" aria-label="Creativo de ${m.marca}"></div></a>`).join('');
 
-  const tiles = [['Inversión total', F.usd(inv), 'tres marcas', 'var(--cyan)'], ['Impresiones', F.int(imp), 'CPM ' + F.usd(inv / imp * 1000), 'var(--navy)'],
-    ['Interacciones', F.int(inter), F.pct2(inter / imp) + ' de interacción', 'var(--cyan)'], ...M.map((m) => ['Alcance ' + m.marca, F.int(m.alcance), 'frecuencia ' + F.d2(m.frecuencia), COL[m.marca]])];
+  const tiles = [...M.map((m) => ['Alcance ' + m.marca, F.int(m.alcance), 'frecuencia ' + F.d2(m.frecuencia), COL[m.marca]]), ['Impresiones', F.int(imp), 'CPM ' + F.usd(inv / imp * 1000), 'var(--navy)'],
+    ['Interacciones', F.int(inter), F.pct2(inter / imp) + ' de interacción', 'var(--cyan)'], ['Inversión total', F.usd(inv), 'tres marcas', 'var(--cyan)']];
   const KPI = { alcance: 90000, imp: 180000, frec: 1 };
   const kbar = (v, k, col) => { const p = v / k; return `<div class="kbar" style="--c:${col}"><i style="width:${Math.min(p, 1) * 100}%"></i></div><em class="kp${p >= 1 ? ' ok' : ''}">${F.pct(p)} del KPI${p >= 1 ? ' ✓' : ''}</em>`; };
   const frecTxt = (f) => { const d = f - KPI.frec; return Math.abs(d) < .005 ? 'igual al KPI' : (d > 0 ? '+' : '−') + F.d2(Math.abs(d)) + ' sobre KPI'.replace('sobre', d > 0 ? 'sobre' : 'bajo'); };
